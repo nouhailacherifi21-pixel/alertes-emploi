@@ -25784,6 +25784,48 @@
    "key": "agent de maintenance entretien travaux h f|emeis",
    "at": "2026-11-29T15:14:47+00:00",
    "reason": "Poste d'agent de maintenance/entretien bâtiment dans une clinique (sécurité incendie, GMAO, travaux, espaces verts, énergie), sans aucun lien avec la qualité ou le traitement de l'eau ; niveau technicien/agent, non Bac+5. Contrat CDI à L'Haÿ-les-Roses (94), expérience non précisée."
+  },
+  "4496708010": {
+   "status": "title_excluded",
+   "title": "Offre de stage - ACTIERRA – Service EAU – Assainissement routier",
+   "company": "Actierra",
+   "url": "https://www.linkedin.com/jobs/view/4496708010/",
+   "key": "offre de stage actierra service eau assainissement routier|actierra",
+   "at": "2026-12-01T08:44:50+00:00"
+  },
+  "4496599710": {
+   "status": "title_excluded",
+   "title": "Coordinateur de pôle Technicien de laboratoire ou IDE polyvalent - F/H",
+   "company": "Eurofins Biologie Médicale",
+   "url": "https://www.linkedin.com/jobs/view/4496599710/",
+   "key": "coordinateur de pole technicien de laboratoire ou ide polyvalent f h|eurofins",
+   "at": "2026-12-01T08:44:50+00:00"
+  },
+  "4493822975": {
+   "status": "title_excluded",
+   "title": "Chef de Projet Senior (F/H/X) – Data Centers & Projets Industriels",
+   "company": "Drees & Sommer France",
+   "url": "https://www.linkedin.com/jobs/view/4493822975/",
+   "key": "chef de projet senior f h x data centers projets industriels|drees",
+   "at": "2026-12-01T08:44:50+00:00"
+  },
+  "4496591937": {
+   "status": "screened_out",
+   "title": "Chef de groupe travaux réhabilitation H/F",
+   "company": "DEMATHIEU BARD",
+   "url": "https://www.linkedin.com/jobs/view/4496591937/",
+   "key": "chef de groupe travaux rehabilitation h f|demathieu",
+   "at": "2026-12-01T08:44:50+00:00",
+   "reason": "Chef de groupe travaux en bâtiment (réhabilitation, conduite de chantiers) sans aucun lien avec l'eau ni la chimie ; poste de niveau cadre travaux demandant 7 ans d'expérience en entreprise générale, hors profil de l'ingénieure chimiste junior."
+  },
+  "4494827390": {
+   "status": "screened_out",
+   "title": "Ingénieur(e) énergie",
+   "company": "Vulcain Engineering Group",
+   "url": "https://www.linkedin.com/jobs/view/4494827390/",
+   "key": "ingenieur energie|vulcain",
+   "at": "2026-12-01T08:44:50+00:00",
+   "reason": "Le poste porte sur des projets biogaz et méthanisation (études de faisabilité, dossiers ICPE, valorisation énergétique), sans lien avec la qualité ou le traitement de l'eau, même si les stations d'épuration sont citées comme un type de site. Niveau ingénieur Bac+5 en CDI, « première expérience » demandée, mais localisation Île-de-France ou Sud de la France."
   }
  }
 }
