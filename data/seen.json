@@ -25826,6 +25826,41 @@
    "key": "ingenieur energie|vulcain",
    "at": "2026-12-01T08:44:50+00:00",
    "reason": "Le poste porte sur des projets biogaz et méthanisation (études de faisabilité, dossiers ICPE, valorisation énergétique), sans lien avec la qualité ou le traitement de l'eau, même si les stations d'épuration sont citées comme un type de site. Niveau ingénieur Bac+5 en CDI, « première expérience » demandée, mais localisation Île-de-France ou Sud de la France."
+  },
+  "4495459594": {
+   "status": "title_excluded",
+   "title": "Process Development Senior Manager",
+   "company": "Nanobiotix",
+   "url": "https://www.linkedin.com/jobs/view/4495459594/",
+   "key": "process development senior manager|nanobiotix",
+   "at": "2026-12-03T07:33:43+00:00"
+  },
+  "4497120042": {
+   "status": "screened_out",
+   "title": "Chargé ou Chargée d'affaires géotechnique",
+   "company": "Groupe SNCF",
+   "url": "https://www.linkedin.com/jobs/view/4497120042/",
+   "key": "charge ou charge d affaires geotechnique|groupe",
+   "at": "2026-12-03T07:33:43+00:00",
+   "reason": "Poste de chargé d'affaires en géotechnique, ouvrages hydrauliques et risques naturels chez SNCF Réseau : missions centrées sur les ouvrages en terre, la maintenance et le pilotage de contrats, sans lien avec la qualité des eaux ni les analyses physico-chimiques. Niveau Bac+5 exigeant 5 ans d'expérience en géotechnique ou hydraulique, ou 10 ans avec Bac+2/3, contrat non précisé, lieu Saint-Denis (Île-de-France)."
+  },
+  "4498129078": {
+   "status": "screened_out",
+   "title": "Chef de Projets OPC F/H",
+   "company": "CAP INGELEC",
+   "url": "https://www.linkedin.com/jobs/view/4498129078/",
+   "key": "chef de projets opc f h|cap",
+   "at": "2026-12-03T07:33:43+00:00",
+   "reason": "Poste de Chef de Projets OPC dans la construction de bâtiments industriels (planning, budget, coordination de chantier), sans lien avec l'eau ni la chimie. Il exige au moins 10 ans d'expérience sur un poste similaire, ce qui dépasse largement le profil junior de la candidate."
+  },
+  "4498117473": {
+   "status": "screened_out",
+   "title": "Responsable Radar Lab",
+   "company": "Thales",
+   "url": "https://www.linkedin.com/jobs/view/4498117473/",
+   "key": "responsable radar lab|thales",
+   "at": "2026-12-03T07:33:43+00:00",
+   "reason": "Poste de manager du Radar Lab chez Thales à Limours : pilotage de création d'un laboratoire d'expérimentation et d'industrialisation radar, management d'équipe, sans aucun lien avec l'eau. Niveau Bac+5 mais expérience confirmée d'au moins 5 ans en management, contrat non précisé."
   }
  }
 }
