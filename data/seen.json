@@ -1,712 +1,5 @@
 {
  "jobs": {
-  "4435217655": {
-   "status": "duplicate",
-   "title": "Chargé d'exécution (H/F)",
-   "company": "Talents Industrie",
-   "url": "https://www.linkedin.com/jobs/view/4435217655/",
-   "key": "charge d execution h f|talents",
-   "at": "2026-11-03T12:54:21+00:00"
-  },
-  "4433137070": {
-   "status": "duplicate",
-   "title": "Chargé d'exécution (H/F)",
-   "company": "Talents Construction",
-   "url": "https://www.linkedin.com/jobs/view/4433137070/",
-   "key": "charge d execution h f|talents",
-   "at": "2026-11-03T12:54:21+00:00"
-  },
-  "4478784367": {
-   "status": "title_excluded",
-   "title": "STAGE DE FIN D'ETUDES - Ingénieur Systèmes & fluides H/F",
-   "company": "NGE - BTP",
-   "url": "https://www.linkedin.com/jobs/view/4478784367/",
-   "key": "stage de fin d etudes ingenieur systemes fluides h f|nge",
-   "at": "2026-11-03T12:54:21+00:00"
-  },
-  "4477986508": {
-   "status": "screened_out",
-   "title": "Chargé d'études et travaux Génie Civil et bâtiment – secteur ferroviaire (F/H)",
-   "company": "Vulcain Engineering Group",
-   "url": "https://www.linkedin.com/jobs/view/4477986508/",
-   "key": "charge d etudes et travaux genie civil et batiment secteur ferroviaire f h|vulcain",
-   "at": "2026-11-03T12:54:21+00:00",
-   "reason": "Le poste de chargé d'études en génie civil et bâtiment pour le ferroviaire porte sur métrés, estimations, suivi de travaux et réception d'ouvrages, sans lien avec l'eau ni la chimie. Le niveau est Bac+2 à Bac+5 avec 2 ans minimum d'expérience, à Neuilly-sur-Seine (Île-de-France)."
-  },
-  "4476021656": {
-   "status": "screened_out",
-   "title": "Chef de Projet ESG H/F",
-   "company": "BNP Paribas Real Estate",
-   "url": "https://www.linkedin.com/jobs/view/4476021656/",
-   "key": "chef de projet esg h f|bnp",
-   "at": "2026-11-03T12:54:21+00:00",
-   "reason": "Poste de chef de projet ESG dans l'immobilier (audits ESG, données énergie et fluides, comités verts), sans lien avec la qualité ou le traitement de l'eau ; les fluides concernent surtout les consommations et déchets. Niveau Bac+5 avec au moins 1 expérience RSE, contrat CDD de 6 mois minimum à Rueil-Malmaison (92)."
-  },
-  "4478703799": {
-   "status": "title_excluded",
-   "title": "Technicien Contrôle Qualité H/F",
-   "company": "SEQENS",
-   "url": "https://www.linkedin.com/jobs/view/4478703799/",
-   "key": "technicien controle qualite h f|seqens",
-   "at": "2026-11-03T14:04:14+00:00"
-  },
-  "4484681312": {
-   "status": "title_excluded",
-   "title": "Stage (F/H) : Analyse et mise en œuvre des réglementations des emballages cosmétiques",
-   "company": "LVMH RECHERCHE",
-   "url": "https://www.linkedin.com/jobs/view/4484681312/",
-   "key": "stage f h analyse et mise en uvre des reglementations des emballages cosmetiques|lvmh",
-   "at": "2026-11-03T14:04:14+00:00"
-  },
-  "4486865992": {
-   "status": "duplicate",
-   "title": "Chef / Cheffe de projet études réglementaires et environnementales",
-   "company": "Artelia",
-   "url": "https://www.linkedin.com/jobs/view/4486865992/",
-   "key": "chef chef de projet etudes reglementaires et environnementales|artelia",
-   "at": "2026-11-03T14:04:14+00:00"
-  },
-  "4486035974": {
-   "status": "title_excluded",
-   "title": "Technicien de maintenance (H/F)",
-   "company": "PAPREC",
-   "url": "https://www.linkedin.com/jobs/view/4486035974/",
-   "key": "technicien de maintenance h f|paprec",
-   "at": "2026-11-03T14:04:14+00:00"
-  },
-  "4486891002": {
-   "status": "title_excluded",
-   "title": "Directeur de la transition énergétique H/F",
-   "company": "Ville de Clichy-la-Garenne",
-   "url": "https://www.linkedin.com/jobs/view/4486891002/",
-   "key": "directeur de la transition energetique h f|ville",
-   "at": "2026-11-03T14:04:14+00:00"
-  },
-  "4486059025": {
-   "status": "title_excluded",
-   "title": "Final Year Internship Consultant - Energy, Utilities & Low Carbon Solutions",
-   "company": "PPT Consulting",
-   "url": "https://www.linkedin.com/jobs/view/4486059025/",
-   "key": "final year internship consultant energy utilities low carbon solutions|ppt",
-   "at": "2026-11-03T14:04:14+00:00"
-  },
-  "4486030962": {
-   "status": "title_excluded",
-   "title": "Technicien de maintenance - électrotechnicien (H/F)",
-   "company": "PAPREC",
-   "url": "https://www.linkedin.com/jobs/view/4486030962/",
-   "key": "technicien de maintenance electrotechnicien h f|paprec",
-   "at": "2026-11-03T14:04:14+00:00"
-  },
-  "4486046796": {
-   "status": "title_excluded",
-   "title": "Technicien maintenance électrotechnicien H/F",
-   "company": "PAPREC",
-   "url": "https://www.linkedin.com/jobs/view/4486046796/",
-   "key": "technicien maintenance electrotechnicien h f|paprec",
-   "at": "2026-11-03T14:04:14+00:00"
-  },
-  "4486050556": {
-   "status": "title_excluded",
-   "title": "Senior Consultant – Energy & Utilities",
-   "company": "PPT Consulting",
-   "url": "https://www.linkedin.com/jobs/view/4486050556/",
-   "key": "senior consultant energy utilities|ppt",
-   "at": "2026-11-03T14:04:14+00:00"
-  },
-  "4013494373": {
-   "status": "title_excluded",
-   "title": "CEA - Technicien laser et optique instrumentale - LIDYL H/F",
-   "company": "CEA",
-   "url": "https://www.linkedin.com/jobs/view/4013494373/",
-   "key": "cea technicien laser et optique instrumentale lidyl h f|cea",
-   "at": "2026-11-03T14:04:14+00:00"
-  },
-  "4404431749": {
-   "status": "title_excluded",
-   "title": "STAGE - Assistant Développement Matières (H/F)",
-   "company": "Hermès",
-   "url": "https://www.linkedin.com/jobs/view/4404431749/",
-   "key": "stage assistant developpement matieres h f|hermes",
-   "at": "2026-11-03T14:04:14+00:00"
-  },
-  "4484677411": {
-   "status": "title_excluded",
-   "title": "STAGE BAC+5 : génie atomique H/F",
-   "company": "ASNR - Autorité de sûreté nucléaire et de radioprotection",
-   "url": "https://www.linkedin.com/jobs/view/4484677411/",
-   "key": "stage bac 5 genie atomique h f|asnr",
-   "at": "2026-11-03T14:04:14+00:00"
-  },
-  "4476007289": {
-   "status": "screened_out",
-   "title": "Responsable qualité hygiène et environnement",
-   "company": "MAYOLY",
-   "url": "https://www.linkedin.com/jobs/view/4476007289/",
-   "key": "responsable qualite hygiene et environnement|mayoly",
-   "at": "2026-11-03T14:04:14+00:00",
-   "reason": "Poste de Responsable QHSE dans l'industrie pharmaceutique et cosmétique, centré sur audits, formations e-learning, référentiels BPF/ISO et digitalisation, sans lien avec le traitement ou l'analyse des eaux. Niveau Bac+5 mais expérience de 7 ans minimum et management fonctionnel exigé."
-  },
-  "4486879556": {
-   "status": "screened_out",
-   "title": "Chef / Cheffe de projet études réglementaires et environnementales",
-   "company": "Artelia",
-   "url": "https://www.linkedin.com/jobs/view/4486879556/",
-   "key": "chef chef de projet etudes reglementaires et environnementales|artelia",
-   "at": "2026-11-03T14:04:14+00:00",
-   "reason": "Poste de chef de projet études réglementaires et environnementales en infrastructures et transport (dossiers d'autorisation environnementale, loi sur l'eau, DUP, CNPN), niveau Bac+5 en CDI. Les missions sont avant tout réglementaires et environnementales pour des projets de transport, avec seulement un aspect loi sur l'eau marginal, et l'expérience exigée est d'au moins 4 ans."
-  },
-  "4486872836": {
-   "status": "screened_out",
-   "title": "Ingénieure spécialiste / Ingénieur spécialiste Plomberie - Sécurité Incendie - Sprinkler",
-   "company": "Artelia",
-   "url": "https://www.linkedin.com/jobs/view/4486872836/",
-   "key": "ingenieur specialiste ingenieur specialiste plomberie securite incendie sprinkler|artelia",
-   "at": "2026-11-03T14:04:14+00:00",
-   "reason": "L'offre concerne la plomberie sanitaire et les systèmes d'extinction automatique à eau (sprinklers) dans le bâtiment, pour un bureau d'études multidisciplinaire : conception d'installations, dimensionnement, suivi de travaux. Ce n'est pas un poste de qualité ou de traitement des eaux, et le secteur est celui du bâtiment et de la protection incendie. Le poste est de niveau ingénieur, mais exige 8 ans d'expérience minimum, bien au-delà de la limite de 3 ans."
-  },
-  "4486866029": {
-   "status": "screened_out",
-   "title": "Paysagiste - Chargé(e) de projet",
-   "company": "Reid Brewin Architectes",
-   "url": "https://www.linkedin.com/jobs/view/4486866029/",
-   "key": "paysagiste charge de projet|reid",
-   "at": "2026-11-03T14:04:14+00:00",
-   "reason": "Poste de paysagiste chef de projet en maîtrise d'œuvre : conception d'aménagements paysagers, botanique, rédaction de CCTP et suivi de chantier, sans lien avec le traitement, l'analyse ou la chimie de l'eau. Niveau paysagiste concepteur demandant 6 à 10 ans d'expérience confirmée."
-  },
-  "4486046801": {
-   "status": "screened_out",
-   "title": "Consultant – Energy, Utilities & Low Carbon Solutions",
-   "company": "PPT Consulting",
-   "url": "https://www.linkedin.com/jobs/view/4486046801/",
-   "key": "consultant energy utilities low carbon solutions|ppt",
-   "at": "2026-11-03T14:04:14+00:00",
-   "reason": "Poste de consultant en management pour l'énergie et les utilities : missions de conseil (transformation, réglementation, gestion de projets, marketing, SI) sans lien direct avec la qualité ou le traitement de l'eau, seul un exemple de projet concerne l'eau potable via des agents IA. Niveau grande école mais expérience d'au moins 2 ans, « consultant confirmé »."
-  },
-  "4486879893": {
-   "status": "title_excluded",
-   "title": "IDE ou Technicien laboratoire F/H",
-   "company": "Eurofins Biologie Médicale",
-   "url": "https://www.linkedin.com/jobs/view/4486879893/",
-   "key": "ide ou technicien laboratoire f h|eurofins",
-   "at": "2026-11-03T15:51:00+00:00"
-  },
-  "4486881755": {
-   "status": "title_excluded",
-   "title": "IDE ou Technicien laboratoire F/H",
-   "company": "Eurofins Biologie Médicale",
-   "url": "https://www.linkedin.com/jobs/view/4486881755/",
-   "key": "ide ou technicien laboratoire f h|eurofins",
-   "at": "2026-11-03T15:51:00+00:00"
-  },
-  "4486895102": {
-   "status": "title_excluded",
-   "title": "IDE ou Technicien laboratoire F/H",
-   "company": "Eurofins Biologie Médicale",
-   "url": "https://www.linkedin.com/jobs/view/4486895102/",
-   "key": "ide ou technicien laboratoire f h|eurofins",
-   "at": "2026-11-03T15:51:00+00:00"
-  },
-  "4486885590": {
-   "status": "title_excluded",
-   "title": "IDE ou Technicien laboratoire F/H",
-   "company": "Eurofins Biologie Médicale",
-   "url": "https://www.linkedin.com/jobs/view/4486885590/",
-   "key": "ide ou technicien laboratoire f h|eurofins",
-   "at": "2026-11-03T15:51:00+00:00"
-  },
-  "4486885580": {
-   "status": "title_excluded",
-   "title": "IDE ou Technicien laboratoire F/H",
-   "company": "Eurofins Biologie Médicale",
-   "url": "https://www.linkedin.com/jobs/view/4486885580/",
-   "key": "ide ou technicien laboratoire f h|eurofins",
-   "at": "2026-11-03T15:51:00+00:00"
-  },
-  "4486876837": {
-   "status": "title_excluded",
-   "title": "Infirmier ou Technicien laboratoire F/H",
-   "company": "Eurofins Biologie Médicale",
-   "url": "https://www.linkedin.com/jobs/view/4486876837/",
-   "key": "infirmier ou technicien laboratoire f h|eurofins",
-   "at": "2026-11-03T15:51:00+00:00"
-  },
-  "4486881694": {
-   "status": "title_excluded",
-   "title": "IDE ou Technicien laboratoire volant(e) F/H",
-   "company": "Eurofins Biologie Médicale",
-   "url": "https://www.linkedin.com/jobs/view/4486881694/",
-   "key": "ide ou technicien laboratoire volant f h|eurofins",
-   "at": "2026-11-03T15:51:00+00:00"
-  },
-  "4486895136": {
-   "status": "title_excluded",
-   "title": "IDE ou Technicien laboratoire F/H",
-   "company": "Eurofins Biologie Médicale",
-   "url": "https://www.linkedin.com/jobs/view/4486895136/",
-   "key": "ide ou technicien laboratoire f h|eurofins",
-   "at": "2026-11-03T15:51:00+00:00"
-  },
-  "4484692063": {
-   "status": "title_excluded",
-   "title": "Alternance - Adjoint Responsable d'établissement H/F",
-   "company": "IFAE",
-   "url": "https://www.linkedin.com/jobs/view/4484692063/",
-   "key": "alternance adjoint responsable d etablissement h f|ifae",
-   "at": "2026-11-03T15:51:00+00:00"
-  },
-  "4478560960": {
-   "status": "title_excluded",
-   "title": "Stage ingénieur multi-physique - H/F",
-   "company": "Thales",
-   "url": "https://www.linkedin.com/jobs/view/4478560960/",
-   "key": "stage ingenieur multi physique h f|thales",
-   "at": "2026-11-03T15:51:00+00:00"
-  },
-  "4478563870": {
-   "status": "title_excluded",
-   "title": "Stage ingénieur modélisation écoulements diphasiques - H/F",
-   "company": "Thales",
-   "url": "https://www.linkedin.com/jobs/view/4478563870/",
-   "key": "stage ingenieur modelisation ecoulements diphasiques h f|thales",
-   "at": "2026-11-03T15:51:00+00:00"
-  },
-  "4486889357": {
-   "status": "screened_out",
-   "title": "Adjoint / Adjointe au Responsable de Pôle FLUIDES - Bâtiment",
-   "company": "Artelia",
-   "url": "https://www.linkedin.com/jobs/view/4486889357/",
-   "key": "adjoint adjointe au responsable de pole fluides batiment|artelia",
-   "at": "2026-11-03T15:51:00+00:00",
-   "reason": "Poste d'adjoint au responsable de pôle Fluides bâtiment (CVC, plomberie, protection incendie, VRD) : conception et encadrement de bureau d'études, sans lien avec la qualité ou le traitement de l'eau. Niveau Bac+5 mais exige 6 ans minimum d'expérience et management d'équipe."
-  },
-  "4486888278": {
-   "status": "screened_out",
-   "title": "Ingénieure / Ingénieur VRD Confirmé(e)",
-   "company": "Artelia",
-   "url": "https://www.linkedin.com/jobs/view/4486888278/",
-   "key": "ingenieur ingenieur vrd confirme|artelia",
-   "at": "2026-11-03T15:51:00+00:00",
-   "reason": "Poste d'ingénieur VRD confirmé (voiries, terrassements, réseaux humides et secs, gestion des eaux pluviales) en bureau d'études, à Choisy-le-Roi, demandant environ 10 ans d'expérience. Les missions relèvent du génie civil et de l'aménagement, sans lien avec la qualité ou le traitement de l'eau au sens du profil."
-  },
-  "4486067094": {
-   "status": "screened_out",
-   "title": "Chargé d'étude - H/F",
-   "company": "INHNI",
-   "url": "https://www.linkedin.com/jobs/view/4486067094/",
-   "key": "charge d etude h f|inhni",
-   "at": "2026-11-03T15:51:00+00:00",
-   "reason": "L'offre concerne la conception d'offres de nettoyage et de propreté (chiffrage, études techniques, appels d'offres) dans le secteur de la propreté et de l'environnement, sans lien avec la qualité des eaux, l'analyse des eaux ou le traitement de l'eau. Le poste est de niveau Bac+5 demandé en chargé d'étude, avec au moins 2 ans d'expérience exigés, contrat non précisé, à Paris."
-  },
-  "4486886610": {
-   "status": "screened_out",
-   "title": "Data Engineer Confirmé F/H",
-   "company": "InVivo",
-   "url": "https://www.linkedin.com/jobs/view/4486886610/",
-   "key": "data engineer confirme f h|invivo",
-   "at": "2026-11-03T15:51:00+00:00",
-   "reason": "Poste de Data Engineer confirmé dans une Digital Factory agricole : pipelines de données, Spark/Databricks, CI/CD, sans aucun lien avec la qualité ou le traitement de l'eau. Niveau Bac+5 mais 5 à 7 ans d'expérience demandés, CDI à Courbevoie/La Défense (92)."
-  },
-  "4454118417": {
-   "status": "screened_out",
-   "title": "Superviseur Mécanique et piping",
-   "company": "Anotech",
-   "url": "https://www.linkedin.com/jobs/view/4454118417/",
-   "key": "superviseur mecanique et piping|anotech",
-   "at": "2026-11-03T15:51:00+00:00",
-   "reason": "L'offre concerne la supervision de montage mécanique et de tuyauterie sur chantiers industriels, énergie et oil & gas en Europe, sans lien avec la qualité ou le traitement de l'eau. Le poste demande une forte expérience terrain et de l'encadrement de prestataires, ce qui ne correspond pas au profil analytique de la candidate."
-  },
-  "4486881702": {
-   "status": "screened_out",
-   "title": "Experte / Expert CVCD - Secteur Hospitalier",
-   "company": "Artelia",
-   "url": "https://www.linkedin.com/jobs/view/4486881702/",
-   "key": "experte expert cvcd secteur hospitalier|artelia",
-   "at": "2026-11-03T15:51:00+00:00",
-   "reason": "Poste d'expert CVC (chauffage, ventilation, climatisation) en bâtiment hospitalier, sans lien avec la qualité ou le traitement de l'eau : il s'agit de conception d'installations techniques de santé. Il exige un diplôme d'ingénieur et 10 à 15 ans d'expérience, soit un niveau senior très éloigné du profil junior de la candidate."
-  },
-  "4476065649": {
-   "status": "screened_out",
-   "title": "CONTROLEUR QUALITE",
-   "company": "Arabelle Solutions",
-   "url": "https://www.linkedin.com/jobs/view/4476065649/",
-   "key": "controleur qualite|arabelle",
-   "at": "2026-11-03T15:51:00+00:00",
-   "reason": "Poste de contrôleur qualité atelier et opérateur CND en mécanique industrielle (contrôles dimensionnels, ressuage, ultrasons) pour pièces de rechange de production d'électricité : aucun lien avec l'eau, niveau technicien/contrôle, exigeant plus de 5 ans d'expérience en contrôle mécanique."
-  },
-  "4484688446": {
-   "status": "screened_out",
-   "title": "Validation plan manager",
-   "company": "UTAC",
-   "url": "https://www.linkedin.com/jobs/view/4484688446/",
-   "key": "validation plan manager|utac",
-   "at": "2026-11-03T15:51:00+00:00",
-   "reason": "Poste de manager de plans de validation d'essais dans l'automobile (gestion de projet, planning, interface client), sans lien avec l'eau ni la chimie des eaux. Il demande Bac+5 et 10 ans d'expérience en gestion de projet automobile, donc niveau cadre mais expérience largement au-delà de 3 ans, et le lieu est Linas (Essonne, 91), hors Paris/IDF non : Linas est bien en Essonne donc en Île-de-France."
-  },
-  "4478580125": {
-   "status": "screened_out",
-   "title": "IVVQM",
-   "company": "Thales",
-   "url": "https://www.linkedin.com/jobs/view/4478580125/",
-   "key": "ivvqm|thales",
-   "at": "2026-11-03T15:51:00+00:00",
-   "reason": "Poste d'ingénierie système en IVVQ (intégration, vérification, validation, qualification) d'autodirecteurs radar à antenne active pour la défense, sans lien avec l'eau. Niveau Bac+5 ingénieur, expérience non chiffrée, contrat non indiqué, lieu Élancourt (Yvelines)."
-  },
-  "4479047321": {
-   "status": "title_excluded",
-   "title": "Technicien(ne) itinérant(e) en traitement de l’eau - Global High Tech (H/F)",
-   "company": "Nalco Water, An Ecolab Company",
-   "url": "https://www.linkedin.com/jobs/view/4479047321/",
-   "key": "technicien itinerant en traitement de l eau global high tech h f|nalco",
-   "at": "2026-11-03T16:47:25+00:00"
-  },
-  "4476422897": {
-   "status": "title_excluded",
-   "title": "Stage TFE - Chargé d’étude performance énergétique F/H",
-   "company": "Eiffage Construction",
-   "url": "https://www.linkedin.com/jobs/view/4476422897/",
-   "key": "stage tfe charge d etude performance energetique f h|eiffage",
-   "at": "2026-11-03T16:47:25+00:00"
-  },
-  "4486075075": {
-   "status": "screened_out",
-   "title": "Ingénieur Traitement de l'Eau H/F",
-   "company": "otimo",
-   "url": "https://www.linkedin.com/jobs/view/4486075075/",
-   "key": "ingenieur traitement de l eau h f|otimo",
-   "at": "2026-11-03T16:47:25+00:00",
-   "reason": "Poste d'ingénieur conception et dimensionnement de stations de traitement d'eau (potabilisation), avec appels d'offres, suivi de sous-traitants et chantier, donc plutôt ingénierie de projet que laboratoire. Il demande 5 ans minimum d'expérience, ce qui dépasse le profil junior de la candidate, et le contrat n'est pas indiqué."
-  },
-  "4479041650": {
-   "status": "title_excluded",
-   "title": "Technicien(ne) itinérant(e) en traitement de l’eau - Global High Tech (H/F)",
-   "company": "Nalco Water, An Ecolab Company",
-   "url": "https://www.linkedin.com/jobs/view/4479041650/",
-   "key": "technicien itinerant en traitement de l eau global high tech h f|nalco",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4487023029": {
-   "status": "title_excluded",
-   "title": "Stagiaire Ingénieur Etude GC (H/F)",
-   "company": "SUEZ",
-   "url": "https://www.linkedin.com/jobs/view/4487023029/",
-   "key": "stagiaire ingenieur etude gc h f|suez",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4484695717": {
-   "status": "title_excluded",
-   "title": "Stage Responsable Qualité DPH (F/H)",
-   "company": "Carrefour",
-   "url": "https://www.linkedin.com/jobs/view/4484695717/",
-   "key": "stage responsable qualite dph f h|carrefour",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4487019276": {
-   "status": "title_excluded",
-   "title": "IDE ou Technicien laboratoire F/H",
-   "company": "Eurofins",
-   "url": "https://www.linkedin.com/jobs/view/4487019276/",
-   "key": "ide ou technicien laboratoire f h|eurofins",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4469009268": {
-   "status": "title_excluded",
-   "title": "Directeur Commercial - Secteur Eau (H/F)",
-   "company": "UPTOO",
-   "url": "https://www.linkedin.com/jobs/view/4469009268/",
-   "key": "directeur commercial secteur eau h f|uptoo",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4487024129": {
-   "status": "title_excluded",
-   "title": "IDE ou Technicien laboratoire F/H",
-   "company": "Eurofins",
-   "url": "https://www.linkedin.com/jobs/view/4487024129/",
-   "key": "ide ou technicien laboratoire f h|eurofins",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4487011548": {
-   "status": "title_excluded",
-   "title": "IDE ou Technicien laboratoire F/H",
-   "company": "Eurofins",
-   "url": "https://www.linkedin.com/jobs/view/4487011548/",
-   "key": "ide ou technicien laboratoire f h|eurofins",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4487009678": {
-   "status": "title_excluded",
-   "title": "IDE ou Technicien laboratoire F/H",
-   "company": "Eurofins",
-   "url": "https://www.linkedin.com/jobs/view/4487009678/",
-   "key": "ide ou technicien laboratoire f h|eurofins",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4487006884": {
-   "status": "title_excluded",
-   "title": "IDE ou Technicien laboratoire F/H",
-   "company": "Eurofins",
-   "url": "https://www.linkedin.com/jobs/view/4487006884/",
-   "key": "ide ou technicien laboratoire f h|eurofins",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4487015496": {
-   "status": "title_excluded",
-   "title": "Infirmier ou Technicien laboratoire F/H",
-   "company": "Eurofins",
-   "url": "https://www.linkedin.com/jobs/view/4487015496/",
-   "key": "infirmier ou technicien laboratoire f h|eurofins",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4487023177": {
-   "status": "title_excluded",
-   "title": "IDE ou Technicien laboratoire volant(e) F/H",
-   "company": "Eurofins",
-   "url": "https://www.linkedin.com/jobs/view/4487023177/",
-   "key": "ide ou technicien laboratoire volant f h|eurofins",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4487014484": {
-   "status": "title_excluded",
-   "title": "IDE ou Technicien laboratoire F/H (samedis)",
-   "company": "Eurofins",
-   "url": "https://www.linkedin.com/jobs/view/4487014484/",
-   "key": "ide ou technicien laboratoire f h samedis|eurofins",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4487017434": {
-   "status": "title_excluded",
-   "title": "IDE ou Technicien laboratoire F/H (samedis)",
-   "company": "Eurofins",
-   "url": "https://www.linkedin.com/jobs/view/4487017434/",
-   "key": "ide ou technicien laboratoire f h samedis|eurofins",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4484652863": {
-   "status": "title_excluded",
-   "title": "Technicien d'exploitation diffus Seine St Denis F/H",
-   "company": "Dalkia",
-   "url": "https://www.linkedin.com/jobs/view/4484652863/",
-   "key": "technicien d exploitation diffus seine st denis f h|dalkia",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4486060780": {
-   "status": "title_excluded",
-   "title": "Stage Ingénieur·e Energie Carbone",
-   "company": "Pouget Consultants",
-   "url": "https://www.linkedin.com/jobs/view/4486060780/",
-   "key": "stage ingenieur energie carbone|pouget",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4487008668": {
-   "status": "title_excluded",
-   "title": "Directeur service clients France H/F",
-   "company": "Ecolab",
-   "url": "https://www.linkedin.com/jobs/view/4487008668/",
-   "key": "directeur service clients france h f|ecolab",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4484682984": {
-   "status": "title_excluded",
-   "title": "Stage de fin d'études - Ingénieur Travaux VRD IDF H/F",
-   "company": "Brézillon",
-   "url": "https://www.linkedin.com/jobs/view/4484682984/",
-   "key": "stage de fin d etudes ingenieur travaux vrd idf h f|brezillon",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4486894971": {
-   "status": "title_excluded",
-   "title": "Internship – HSE Analytics & Digital Safety Junior Project Manager M/F",
-   "company": "Air Liquide",
-   "url": "https://www.linkedin.com/jobs/view/4486894971/",
-   "key": "internship hse analytics digital safety junior project manager m f|air",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4484650870": {
-   "status": "title_excluded",
-   "title": "Technicien d'exploitation F/H",
-   "company": "Dalkia",
-   "url": "https://www.linkedin.com/jobs/view/4484650870/",
-   "key": "technicien d exploitation f h|dalkia",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4487014035": {
-   "status": "title_excluded",
-   "title": "STAGE - Optimisation de la gestion des données - télémonitoring de la protection cathodique des canalisations de transport de gaz",
-   "company": "Air Liquide",
-   "url": "https://www.linkedin.com/jobs/view/4487014035/",
-   "key": "stage optimisation de la gestion des donnees telemonitoring de la protection cathodique des canalisations de transport de gaz|air",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4487009587": {
-   "status": "title_excluded",
-   "title": "STAGE - Technicien(ne) Qualité (H/F)",
-   "company": "EssilorLuxottica",
-   "url": "https://www.linkedin.com/jobs/view/4487009587/",
-   "key": "stage technicien qualite h f|essilorluxottica",
-   "at": "2026-11-03T17:43:12+00:00"
-  },
-  "4487011391": {
-   "status": "screened_out",
-   "title": "Ingénieur confirmé MOE Traitement de l'eau - H/F",
-   "company": "SUEZ",
-   "url": "https://www.linkedin.com/jobs/view/4487011391/",
-   "key": "ingenieur confirme moe traitement de l eau h f|suez",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "Poste d'ingénieur confirmé en maîtrise d'œuvre de stations d'épuration et usines d'eau potable (traitement de l'eau), niveau ingénieur Bac+5, CDI à Nanterre. Il exige au moins 5 ans d'expérience et « confirmé », ce qui dépasse largement le profil junior de la candidate (environ 1 an)."
-  },
-  "4467205408": {
-   "status": "screened_out",
-   "title": "Contrat Armées Jeunesse niveau ingénieur F/H",
-   "company": "Civils de la Défense",
-   "url": "https://www.linkedin.com/jobs/view/4467205408/",
-   "key": "contrat armees jeunesse niveau ingenieur f h|civils",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "L'offre concerne la préparation d'échantillons biologiques, l'immunofluorescence et la microscopie à fluorescence dans un institut de recherche médicale, sans lien avec l'eau. Le niveau demandé est Bac+3 à licence, avec un contrat Armées Jeunesse, donc non ingénieur."
-  },
-  "4484686914": {
-   "status": "screened_out",
-   "title": "Responsable Expertise Maintenance",
-   "company": "SAUR",
-   "url": "https://www.linkedin.com/jobs/view/4484686914/",
-   "key": "responsable expertise maintenance|saur",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "Poste de management de la maintenance (supervision d'équipes, planification des interventions, GMAO, budgets) dans le secteur de l'eau, orienté exploitation et maintenance plutôt que qualité ou analyse des eaux. Il exige 5 à 10 ans d'expérience sur un poste similaire et un Bac+3 à Bac+5 en maintenance industrielle ou métiers de l'eau, avec un CDI et une localisation à Issy-les-Moulineaux."
-  },
-  "4487008259": {
-   "status": "screened_out",
-   "title": "Chef de Projet MOE Ouvrages Hydrauliques  - H/F",
-   "company": "SUEZ",
-   "url": "https://www.linkedin.com/jobs/view/4487008259/",
-   "key": "chef de projet moe ouvrages hydrauliques h f|suez",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "Le poste porte sur la conception, les études de faisabilité et la surveillance réglementaire d'ouvrages hydrauliques (barrages, digues) et la supervision de travaux de génie civil, relevant davantage du génie civil que de la qualité ou du traitement des eaux. Il demande un Bac+5 avec 9 ans d'expérience minimum, bien au-delà du profil junior de la candidate."
-  },
-  "4487014443": {
-   "status": "screened_out",
-   "title": "Ingénieur Travaux Tuyauterie H/F",
-   "company": "Ortec Group",
-   "url": "https://www.linkedin.com/jobs/view/4487014443/",
-   "key": "ingenieur travaux tuyauterie h f|ortec",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "Le poste est un Ingénieur Travaux en tuyauterie industrielle : préparation de chantier, lecture de plans isométriques, coordination d'équipes et suivi de chantier à Dreux, sans lien avec la qualité ou le traitement de l'eau. Le niveau est cadre ingénieur en CDI, l'expérience demandée est nulle (jeune diplômé), mais le lieu de travail principal est Dreux (28) et le poste est hors eau."
-  },
-  "4461205859": {
-   "status": "screened_out",
-   "title": "Cheffe / Chef de projet Technique - Réseaux de Chaleur",
-   "company": "Artelia",
-   "url": "https://www.linkedin.com/jobs/view/4461205859/",
-   "key": "chef chef de projet technique reseaux de chaleur|artelia",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "Le poste est un chef de projet technique sur des études de réseaux de chaleur (valorisation énergétique, chauffage urbain), sans lien avec la qualité ou le traitement de l'eau ni la chimie des eaux, malgré le mot « eau » dans la présentation générale d'Artelia. Niveau Bac+5 et CDI en Île-de-France, mais 5 ans d'expérience minimum et profil « expérimenté » avec management d'équipe."
-  },
-  "4484695743": {
-   "status": "screened_out",
-   "title": "Responsable de la régie bâtiment (H/F)",
-   "company": "Ville de Trappes",
-   "url": "https://www.linkedin.com/jobs/view/4484695743/",
-   "key": "responsable de la regie batiment h f|ville",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "Poste de responsable de régie bâtiment en management de six régies de métiers du bâtiment (plomberie, électricité, maçonnerie, etc.) et de la maintenance des bâtiments publics, sans aucun lien avec l'eau ni la chimie. Niveau Bac professionnel minimum, management d'équipe confirmé exigé, contrat non précisé, localisation à Trappes (Yvelines)."
-  },
-  "4484693606": {
-   "status": "screened_out",
-   "title": "Projeteur - Projeteuse VRD / Aménagements urbains",
-   "company": "L'Usine Nouvelle",
-   "url": "https://www.linkedin.com/jobs/view/4484693606/",
-   "key": "projeteur projeteuse vrd amenagements urbains|l",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "Poste de projeteur VRD et aménagements urbains (nivellement, cubatures, plans de réseaux, gestion alternative des eaux pluviales), niveau Bac+2 minimum, technique de dessin sur Autocad/Covadis, sans lien avec la qualité ou le traitement de l'eau au sens laboratoire ou procédés. Expérience de 5 ans minimum demandée, contrat non indiqué, localisation Choisy-le-Roi (Val-de-Marne, IDF)."
-  },
-  "4486899919": {
-   "status": "screened_out",
-   "title": "Chef de projet MOE H/F",
-   "company": "COTEC",
-   "url": "https://www.linkedin.com/jobs/view/4486899919/",
-   "key": "chef de projet moe h f|cotec",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "Poste de chef de projet maîtrise d'œuvre dans le bâtiment (coordination TCE, conformité DTU, suivi économique), sans lien avec l'eau ni la chimie. Niveau Bac+5 mais exige 5 ans minimum d'expérience en MOE TCE, et le contrat est un CDI à Pantin."
-  },
-  "4486081036": {
-   "status": "screened_out",
-   "title": "Ingénieur industrialisation / procédés — Pharma & agroalimentaire (H/F)",
-   "company": "altizem",
-   "url": "https://www.linkedin.com/jobs/view/4486081036/",
-   "key": "ingenieur industrialisation procedes pharma agroalimentaire h f|altizem",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "Le poste d'ingénieur industrialisation/procédés porte sur l'industrialisation, le transfert d'échelle et l'amélioration de procédés dans la pharma et l'agroalimentaire, sans lien avec la qualité ou le traitement de l'eau. Niveau ingénieur mais secteur hors eau ; l'expérience demandée est une « première expérience » non chiffrée, le contrat n'est pas indiqué."
-  },
-  "4484695738": {
-   "status": "screened_out",
-   "title": "Commercial B2B (Uniquement reconnu travailleur handicapé) F/H",
-   "company": "kliff par randstad",
-   "url": "https://www.linkedin.com/jobs/view/4484695738/",
-   "key": "commercial b2b uniquement reconnu travailleur handicape f h|kliff",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "L'offre concerne un poste de commercial B2B dans le recyclage et la revalorisation des déchets (DEEE, réemploi), sans lien avec la qualité ou le traitement de l'eau ; le niveau n'est pas ingénieur Bac+5 et l'expérience demandée dépasse 3 ans (2 à 5 ans)."
-  },
-  "4487011224": {
-   "status": "screened_out",
-   "title": "Zootechnicien-ne sur espèce caprine",
-   "company": "INRAE",
-   "url": "https://www.linkedin.com/jobs/view/4487011224/",
-   "key": "zootechnicien ne sur espece caprine|inrae",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "Poste de zootechnicien(ne) caprin en élevage expérimental : soins aux animaux, traite, alimentation et entretien des locaux, sans lien avec l'eau ni la chimie. Niveau BTS (Bac+2), non Bac+5, et contrat non précisé."
-  },
-  "4487002832": {
-   "status": "screened_out",
-   "title": "Étude technico-économique d'une poche MVDC pour l'intégration d'usages industriels",
-   "company": "EDF",
-   "url": "https://www.linkedin.com/jobs/view/4487002832/",
-   "key": "etude technico economique d une poche mvdc pour l integration d usages industriels|edf",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "Stage de fin d'études en R&D électrique (EDF) sur l'étude technico-économique de réseaux MVDC pour l'intégration d'usages industriels : aucune mission liée à l'eau, qualité des eaux ou traitement de l'eau. Niveau Bac+5 (ingénieur ou M2) mais il s'agit d'un stage de 6 mois, donc contrat non éligible."
-  },
-  "4486068828": {
-   "status": "screened_out",
-   "title": "Chargé(e) de Projet R&D",
-   "company": "Vulcain Engineering Group",
-   "url": "https://www.linkedin.com/jobs/view/4486068828/",
-   "key": "charge de projet r d|vulcain",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "L'offre est un poste de chargé de projet R&D Bac+5 en pharma, biotech et cosmétique (galénique, bioprocédés, BPF), sans lien avec le traitement, la qualité ou la chimie des eaux, donc hors domaine recherché. Elle demande une première expérience en gestion de projets R&D, sans durée précisée, et propose un CDI à Paris."
-  },
-  "4485012023": {
-   "status": "screened_out",
-   "title": "INGENIEUR ESSAIS STRUCTURE (H/F)",
-   "company": "FLYING WHALES",
-   "url": "https://www.linkedin.com/jobs/view/4485012023/",
-   "key": "ingenieur essais structure h f|flying",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "Ingénieur essais structure pour dirigeable : bancs d'essais mécaniques, essais dynamiques et statiques, jauges de contrainte, structures composites, sans lien avec l'eau ni la qualité des eaux. Expérience demandée de 5 à 10 ans, incompatible avec le profil junior."
-  },
-  "4486888860": {
-   "status": "screened_out",
-   "title": "Responsable équipement inertiel  F/H",
-   "company": "MBDA",
-   "url": "https://www.linkedin.com/jobs/view/4486888860/",
-   "key": "responsable equipement inertiel f h|mbda",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "Le poste porte sur les équipements inertiels (gyromètres, accéléromètres, centrales inertielles) pour la navigation de systèmes de défense : aucun lien avec l'eau ni avec la qualité, l'analyse ou le traitement des eaux. Il demande plus de 6 ans d'expérience, un profil Bac+5 de responsable/ingénieur, et un contrat non précisé."
-  },
-  "4486061954": {
-   "status": "screened_out",
-   "title": "Field Applications Scientist",
-   "company": "Takara Bio Europe",
-   "url": "https://www.linkedin.com/jobs/view/4486061954/",
-   "key": "field applications scientist|takara",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "Field Applications Scientist en biologie moléculaire (NGS, Spatial Biology) chez Takara Bio, sans lien avec l'eau : missions de support technique client sur des workflows génomiques. Le poste exige 3 ans minimum d'expérience FAS et de laboratoire, un MSc/PhD en biologie, et impose 50-75% de déplacements à travers l'Europe, avec un télétravail depuis l'Allemagne, le Royaume-Uni ou la France ; l'adresse indiquée est Saint-Germain-en-Laye."
-  },
-  "4487006472": {
-   "status": "screened_out",
-   "title": "Intégration des actions topologiques au calcul des capacités d'accueil du réseau électrique",
-   "company": "EDF",
-   "url": "https://www.linkedin.com/jobs/view/4487006472/",
-   "key": "integration des actions topologiques au calcul des capacites d accueil du reseau electrique|edf",
-   "at": "2026-11-03T17:43:12+00:00",
-   "reason": "Stage de fin d'études ou de césure en R&D électrique (réseau électrique, actions topologiques, capacités d'accueil, Python) : aucune mission liée à l'eau ni à la qualité des eaux. Le niveau est étudiant (stage de 5 à 6 mois), non cadre, et le contrat est un stage."
-  },
   "4486066616": {
    "status": "duplicate",
    "title": "Ingénieur Procédés & Optimisation Énergétique (H/F)",
@@ -14730,6 +14023,86 @@
    "key": "ingenieur preparation construction lot em4 h f|edf",
    "at": "2026-12-08T06:16:22+00:00",
    "reason": "Le poste est un ingénieur préparation construction dans le nucléaire (Framatome/EDF) axé sur la mécanique, tuyauterie, soudage et codes RCC-M/ASME, sans lien avec la qualité ou le traitement de l'eau. Niveau Bac+5 avec expérience nucléaire ou énergie requise, sans durée précisée, contrat non indiqué, à Paris."
+  },
+  "4479716068": {
+   "status": "duplicate",
+   "title": "Engineering Manager - Water Treatment",
+   "company": "Ecolab",
+   "url": "https://www.linkedin.com/jobs/view/4479716068/",
+   "key": "engineering manager water treatment|ecolab",
+   "at": "2026-12-18T17:43:34+00:00"
+  },
+  "4504127816": {
+   "status": "title_excluded",
+   "title": "Technicien de laboratoire  (Pitié Salpêtrière) F/H",
+   "company": "EFS",
+   "url": "https://www.linkedin.com/jobs/view/4504127816/",
+   "key": "technicien de laboratoire pitie salpetriere f h|efs",
+   "at": "2026-12-18T17:43:34+00:00"
+  },
+  "4504119994": {
+   "status": "title_excluded",
+   "title": "Technicien de laboratoire CNRGS F/H",
+   "company": "EFS",
+   "url": "https://www.linkedin.com/jobs/view/4504119994/",
+   "key": "technicien de laboratoire cnrgs f h|efs",
+   "at": "2026-12-18T17:43:34+00:00"
+  },
+  "4500814120": {
+   "status": "title_excluded",
+   "title": "Stage Master : Diagnostic de la précarité alimentaire et des besoins en alimentation durable de la population aux Ulis (Essonne)",
+   "company": "INRAE",
+   "url": "https://www.linkedin.com/jobs/view/4500814120/",
+   "key": "stage master diagnostic de la precarite alimentaire et des besoins en alimentation durable de la population aux ulis essonne|inrae",
+   "at": "2026-12-18T17:43:34+00:00"
+  },
+  "4479859969": {
+   "status": "screened_out",
+   "title": "Industry Technical Consultant - Water Treatment  & Closed Loop Systems | Europe",
+   "company": "Nalco Water, An Ecolab Company",
+   "url": "https://www.linkedin.com/jobs/view/4479859969/",
+   "key": "industry technical consultant water treatment closed loop systems europe|nalco",
+   "at": "2026-12-18T17:43:34+00:00",
+   "reason": "Poste de consultant technique SME en systèmes en boucle fermée : chimie et traitement de l'eau de circuits (corrosion, entartrage, microbiologie), transfert thermique et refroidissement liquide direct-to-chip, avec forte part de déplacements et 5+ ans d'expérience demandés. Le domaine n'est pas la qualité des eaux de l'environnement mais le conditionnement d'eaux de refroidissement, et le poste est en Europe avec télétravail, sans lien clair avec Paris."
+  },
+  "4502540918": {
+   "status": "screened_out",
+   "title": "Ingénieur en analyse chimique",
+   "company": "École normale supérieure",
+   "url": "https://www.linkedin.com/jobs/view/4502540918/",
+   "key": "ingenieur en analyse chimique|ecole",
+   "at": "2026-12-18T17:43:34+00:00",
+   "reason": "L'offre est un poste d'ingénieur d'études en culture cellulaire, microbiologie et biologie (plateforme LBT, équipe METHROX, imagerie des métaux en contexte biologique) à l'ENS Paris, sans lien avec l'eau ni la chimie des eaux. Le poste demande une Licence, un niveau biologie, et un CDD de 24 mois à temps plein."
+  },
+  "4500860523": {
+   "status": "screened_out",
+   "title": "Effect of pH on microbial communities converting CO₂ into acetate in electrosynthesis reactors",
+   "company": "INRAE",
+   "url": "https://www.linkedin.com/jobs/view/4500860523/",
+   "key": "effect of ph on microbial communities converting co2 into acetate in electrosynthesis reactors|inrae",
+   "at": "2026-12-18T17:43:34+00:00",
+   "reason": "Stage de Master 2 en électrosynthèse microbienne (MES) pour la conversion du CO2 en acétate, étudiant l'effet du pH sur les communautés microbiennes ; le poste est un stage (non CDI) de niveau Master, basé à Antony (92). Le sujet relève des biotechnologies environnementales, sans lien direct avec la qualité ou le traitement de l'eau, et le contrat est un stage."
+  },
+  "4495567063": {
+   "status": "screened_out",
+   "title": "BPT Operational Excellence Manager",
+   "company": "Ecolab",
+   "url": "https://www.linkedin.com/jobs/view/4495567063/",
+   "key": "bpt operational excellence manager|ecolab",
+   "at": "2026-12-18T17:43:34+00:00",
+   "reason": "Poste de manager Operational Excellence (amélioration continue, Six Sigma, TPM) pour la division BPT d'Ecolab, centré sur l'excellence opérationnelle manufacturière et l'IA, sans lien avec le traitement ou l'analyse de l'eau. Niveau cadre exigeant un manager en leadership global, expérience senior sans durée précisée, pas de contrat indiqué, lieu Paris mais mobilité mondiale."
+  },
+  "4502559162": {
+   "status": "sent",
+   "title": "Expert.e en développement d'expérimentation physique",
+   "company": "Collège de France",
+   "url": "https://www.linkedin.com/jobs/view/4502559162/",
+   "key": "expert en developpement d experimentation physique|college",
+   "at": "2026-12-18T17:43:34+00:00",
+   "fit_score": 35,
+   "reason": "Poste d'expert en développement d'expérimentation physique au Collège de France, centré sur le développement de prototypes de séparation membranaire nanofluidique et des mesures de transport, avec une application au dessalement (Nexus Eau-Énergie). Le poste demande une thèse de doctorat (niveau Bac+8, au-delà du Bac+5), sans durée d'expérience ni type de contrat précisés.",
+   "experience_required": "",
+   "contract": ""
   }
  }
 }
