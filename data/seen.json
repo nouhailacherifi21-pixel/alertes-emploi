@@ -1,84 +1,5 @@
 {
  "jobs": {
-  "4487224679": {
-   "status": "screened_out",
-   "title": "H/F Post-doctorant(e) en génétique et biologie moléculaire des plantes et en microbiologie",
-   "company": "CNRS Centre-Est",
-   "url": "https://www.linkedin.com/jobs/view/4487224679/",
-   "key": "h f post doctorant en genetique et biologie moleculaire des plantes et en microbiologie|cnrs",
-   "at": "2026-11-04T06:58:31+00:00",
-   "reason": "Post-doctorat en biologie moléculaire végétale portant sur les petits ARN de tomate et une bactérie phytopathogène, sans lien avec l'eau. Niveau Doctorat, CDD de 24 mois à Paris, expérience non précisée."
-  },
-  "4487235218": {
-   "status": "screened_out",
-   "title": "Medical-Grade Alloy Processing Engineer",
-   "company": "Chimie ParisTech - PSL",
-   "url": "https://www.linkedin.com/jobs/view/4487235218/",
-   "key": "medical grade alloy processing engineer|chimie",
-   "at": "2026-11-04T08:18:54+00:00",
-   "reason": "L'offre porte sur la métallurgie des alliages médicaux (NiTi, CoCr) : préparation d'échantillons métalliques, caractérisation, traitements thermomécaniques, sans lien avec l'eau. Le poste est de niveau ingénieur en formation, avec un contrat d'un an renouvelable à Paris puis Barcelone, et aucune expérience exigée."
-  },
-  "4484699262": {
-   "status": "title_excluded",
-   "title": "Chargé qualité et amélioration continue - stage H/F/NB",
-   "company": "Thalie Santé",
-   "url": "https://www.linkedin.com/jobs/view/4484699262/",
-   "key": "charge qualite et amelioration continue stage h f nb|thalie",
-   "at": "2026-11-04T09:26:04+00:00"
-  },
-  "4487240259": {
-   "status": "duplicate",
-   "title": "INGÉNIEUR ESSAIS STRUCTURE (H/F)",
-   "company": "FLYING WHALES",
-   "url": "https://www.linkedin.com/jobs/view/4487240259/",
-   "key": "ingenieur essais structure h f|flying",
-   "at": "2026-11-04T09:26:04+00:00"
-  },
-  "4459529914": {
-   "status": "screened_out",
-   "title": "Laborantin Microbiologique H/F",
-   "company": "ALS",
-   "url": "https://www.linkedin.com/jobs/view/4459529914/",
-   "key": "laborantin microbiologique h f|als",
-   "at": "2026-11-04T09:26:04+00:00",
-   "reason": "Poste de laborantin microbiologique (技术 niveau CAP à Bac STL) en laboratoire alimentaire, sans lien avec l'eau : missions de nettoyage, gestion de consommables et analyses microbiologiques. Niveau technicien, hors domaine eau, expérience de 6 mois à 1 an demandée, CDI à Paris."
-  },
-  "4485066780": {
-   "status": "screened_out",
-   "title": "Responsable Qualité Hygiène Sécurité Environnement (H/F)",
-   "company": "ROT - PROTECTION INCENDIE",
-   "url": "https://www.linkedin.com/jobs/view/4485066780/",
-   "key": "responsable qualite hygiene securite environnement h f|rot",
-   "at": "2026-11-04T09:26:04+00:00",
-   "reason": "Poste de Responsable QHSE en site industriel de fabrication de matériel incendie (Gretz-Armainvilliers) : pilotage des systèmes qualité ISO 9001, sécurité, environnement et ICPE, avec management de 3 personnes. Aucune mission liée à l'eau, niveau Bac+5 mais expérience confirmée de 5 ans minimum et management d'équipe."
-  },
-  "4485077162": {
-   "status": "screened_out",
-   "title": "RESPONSABLE TECHNIQUE INCENDIE – SERVICE HYDRAULIQUE (H/F)",
-   "company": "ROT - PROTECTION INCENDIE",
-   "url": "https://www.linkedin.com/jobs/view/4485077162/",
-   "key": "responsable technique incendie service hydraulique h f|rot",
-   "at": "2026-11-04T09:26:04+00:00",
-   "reason": "Poste de responsable technique en protection incendie hydraulique (RIA, PIA, poteaux incendie), avec management d'équipe et suivi de chantiers : aucune mission ne porte sur la qualité de l'eau, les analyses ou le traitement des eaux, le lien avec l'eau étant purement lié à l'hydraulique incendie. Le poste est cadre, en CDI, à Gretz-Armainvilliers (77), mais demande 3 à 5 ans d'expérience minimum et du management d'équipe."
-  },
-  "4461094044": {
-   "status": "screened_out",
-   "title": "Technico-Commercial Itinérant AW H/F",
-   "company": "Xylem",
-   "url": "https://www.linkedin.com/jobs/view/4461094044/",
-   "key": "technico commercial itinerant aw h f|xylem",
-   "at": "2026-11-04T09:26:04+00:00",
-   "reason": "Poste de technico-commercial itinérant (vente B2B de solutions techniques eau/pompage) : missions principalement commerciales, prospection et négociation, sans travail d'analyse ni de traitement de l'eau. Niveau non Bac+5 explicite, exige 5 ans minimum d'expérience en vente, en CDI basé à Nanterre."
-  },
-  "4486354375": {
-   "status": "screened_out",
-   "title": "Quantum Optics Scientist - Spin-Based Quantum Systems",
-   "company": "Quandela",
-   "url": "https://www.linkedin.com/jobs/view/4486354375/",
-   "key": "quantum optics scientist spin based quantum systems|quandela",
-   "at": "2026-11-04T09:26:04+00:00",
-   "reason": "Offre de chercheur expérimental en optique quantique et physique des spins (PhD exigé, 4+ ans de postdoc) chez Quandela, sans lien avec la qualité ou le traitement de l'eau. Le poste est à Palaiseau, en CDI non précisé."
-  },
   "4470418637": {
    "status": "title_excluded",
    "title": "Stage Mondelez (LU, Oreo, Milka...) Qualité et Sécurité Alimentaire niveau Ingénieur (H/F/X) – 6 mois – SACLAY (Région Parisienne) – Février/Mars 2027",
@@ -13997,6 +13918,116 @@
    "key": "ingenieur qualification validation h f|ep2c",
    "at": "2026-12-18T21:19:16+00:00",
    "reason": "Poste d'ingénieur qualification/validation dans l'industrie pharmaceutique (QI/QO/QP, validation de procédés, nettoyage, BPF/GMP, Annexe 15), sans lien avec l'eau ni les analyses physico-chimiques des eaux. Niveau Bac+3 à Bac+5, expérience demandée de 3 à 5 ans, CDI non précisé, lieu Melun (Île-de-France)."
+  },
+  "4477311546": {
+   "status": "title_excluded",
+   "title": "Ingénieur Méthodes - Génie Civil - EPR2 – Stage TFE (F/H)",
+   "company": "Eiffage Génie Civil",
+   "url": "https://www.linkedin.com/jobs/view/4477311546/",
+   "key": "ingenieur methodes genie civil epr2 stage tfe f h|eiffage",
+   "at": "2026-12-19T11:37:00+00:00"
+  },
+  "4495085788": {
+   "status": "title_excluded",
+   "title": "CS27 BAC+5 - Stage - Environnement (H/F)",
+   "company": "Renault Group",
+   "url": "https://www.linkedin.com/jobs/view/4495085788/",
+   "key": "cs27 bac 5 stage environnement h f|renault",
+   "at": "2026-12-19T11:37:00+00:00"
+  },
+  "4504342522": {
+   "status": "title_excluded",
+   "title": "Stagiaire – Adaptation au changement climatique F/H",
+   "company": "VINCI Concessions",
+   "url": "https://www.linkedin.com/jobs/view/4504342522/",
+   "key": "stagiaire adaptation au changement climatique f h|vinci",
+   "at": "2026-12-19T11:37:00+00:00"
+  },
+  "4504343516": {
+   "status": "title_excluded",
+   "title": "Technicien Instrumentation F/H",
+   "company": "Soletanche Freyssinet",
+   "url": "https://www.linkedin.com/jobs/view/4504343516/",
+   "key": "technicien instrumentation f h|soletanche",
+   "at": "2026-12-19T11:37:00+00:00"
+  },
+  "4504338620": {
+   "status": "title_excluded",
+   "title": "STAGE Chargé d'études acoustique F/H",
+   "company": "Soletanche Freyssinet",
+   "url": "https://www.linkedin.com/jobs/view/4504338620/",
+   "key": "stage charge d etudes acoustique f h|soletanche",
+   "at": "2026-12-19T11:37:00+00:00"
+  },
+  "4495085787": {
+   "status": "title_excluded",
+   "title": "CS27 BAC+5 - Stage - Energie et environnement (H/F)",
+   "company": "Renault Group",
+   "url": "https://www.linkedin.com/jobs/view/4495085787/",
+   "key": "cs27 bac 5 stage energie et environnement h f|renault",
+   "at": "2026-12-19T11:37:00+00:00"
+  },
+  "4504334954": {
+   "status": "title_excluded",
+   "title": "STAGE - Ingénieur.e Géotechnicien.ne F/H",
+   "company": "VINCI Energies",
+   "url": "https://www.linkedin.com/jobs/view/4504334954/",
+   "key": "stage ingenieur geotechnicien ne f h|vinci",
+   "at": "2026-12-19T11:37:00+00:00"
+  },
+  "4504345381": {
+   "status": "screened_out",
+   "title": "Responsable santé et sécurité au travail (CDD) F/H",
+   "company": "VINCI Concessions",
+   "url": "https://www.linkedin.com/jobs/view/4504345381/",
+   "key": "responsable sante et securite au travail cdd f h|vinci",
+   "at": "2026-12-19T11:37:00+00:00",
+   "reason": "Le poste est un CDD de janvier à mars 2027 de responsable santé et sécurité au travail, centré sur la coordination SST, le reporting et les audits dans des infrastructures de transport, sans lien avec l'eau. Le niveau est Bac+5 (3ème cycle SST) et aucune expérience n'est précisée."
+  },
+  "4504337631": {
+   "status": "screened_out",
+   "title": "Projeteur Méthodes génie civil F/H",
+   "company": "DODIN CAMPENON BERNARD",
+   "url": "https://www.linkedin.com/jobs/view/4504337631/",
+   "key": "projeteur methodes genie civil f h|dodin",
+   "at": "2026-12-19T11:37:00+00:00",
+   "reason": "Le poste est un projeteur méthodes en génie civil et travaux souterrains (plans de chantier, modes opératoires, phasages, étaiement), sans lien avec la qualité ou le traitement de l'eau. Le niveau est technicien/projeteur, non Bac+5, et l'expérience en méthodes d'exécution n'est pas chiffrée."
+  },
+  "4504334969": {
+   "status": "screened_out",
+   "title": "Chargé(e) de mission Data et RSE F/H",
+   "company": "VINCI Energies",
+   "url": "https://www.linkedin.com/jobs/view/4504334969/",
+   "key": "charge de mission data et rse f h|vinci",
+   "at": "2026-12-19T11:37:00+00:00",
+   "reason": "Chargé(e) de mission Data et RSE chez VINCI Energies : missions de collecte, analyse de données sociales, Power BI et reporting CSRD, sans lien avec l'eau ni la chimie. Niveau master 2 mais domaine hors sujet, expérience non précisée, contrat non indiqué, poste à Nanterre (Hauts-de-Seine, IDF)."
+  },
+  "4485860158": {
+   "status": "screened_out",
+   "title": "Chargé d'affaires et études de prix F/H  - Fondations - CDI",
+   "company": "Eiffage Génie Civil",
+   "url": "https://www.linkedin.com/jobs/view/4485860158/",
+   "key": "charge d affaires et etudes de prix f h fondations cdi|eiffage",
+   "at": "2026-12-19T11:37:00+00:00",
+   "reason": "Le poste de chargé d'affaires et études de prix en génie civil (fondations) consiste à chiffrer des appels d'offres, analyser des DCE et rédiger des offres, sans aucun lien avec l'eau ni la chimie. Il est de niveau Bac+5 mais exige au moins 5 ans d'expérience en étude de prix."
+  },
+  "4462433967": {
+   "status": "screened_out",
+   "title": "Ingénieur(e) Produit et Process",
+   "company": "Fluke Health Solutions",
+   "url": "https://www.linkedin.com/jobs/view/4462433967/",
+   "key": "ingenieur produit et process|fluke",
+   "at": "2026-12-19T11:37:00+00:00",
+   "reason": "Poste d'ingénieur produit et process en dosimétrie passive (fabrication de dosimètres plastiques, machines spéciales, SolidWorks, amélioration continue), sans lien avec le traitement ou la qualité de l'eau ni avec la chimie des eaux. Niveau ingénieur (Bac+5 implicite) à Vélizy (Île-de-France), mais plus de 3 ans d'expérience demandés et aucun type de contrat indiqué."
+  },
+  "4475141115": {
+   "status": "screened_out",
+   "title": "Industrialisation & Quality Project Manager [CDI]",
+   "company": "Typology",
+   "url": "https://www.linkedin.com/jobs/view/4475141115/",
+   "key": "industrialisation quality project manager cdi|typology",
+   "at": "2026-12-19T11:37:00+00:00",
+   "reason": "Poste d'industrialisation et qualité cosmétique (sous-traitants, audits fournisseurs, transferts de formules et conditionnement, gestion de non-conformités), sans lien avec le traitement ou l'analyse de l'eau. Il exige au moins 5 ans d'expérience et un passé pharma/cosmétique, ce qui ne correspond pas au profil junior en traitement des eaux."
   }
  }
 }
