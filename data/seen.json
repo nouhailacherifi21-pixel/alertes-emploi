@@ -1,49 +1,5 @@
 {
  "jobs": {
-  "4485870056": {
-   "status": "duplicate",
-   "title": "Thermal Leader (m/f)",
-   "company": "FLYING WHALES",
-   "url": "https://www.linkedin.com/jobs/view/4485870056/",
-   "key": "thermal leader m f|flying",
-   "at": "2026-11-05T21:26:21+00:00"
-  },
-  "4485872031": {
-   "status": "screened_out",
-   "title": "Ingénieur Matériaux & Procédés – Composite Aéronautique",
-   "company": "FLYING WHALES",
-   "url": "https://www.linkedin.com/jobs/view/4485872031/",
-   "key": "ingenieur materiaux procedes composite aeronautique|flying",
-   "at": "2026-11-05T21:26:21+00:00",
-   "reason": "L'offre porte sur les matériaux composites aéronautiques (qualification, essais, spécifications pour le LCA60T), sans lien avec l'eau ni la chimie des eaux. Le poste est de niveau ingénieur, mais la lieu indiqué est contradictoire (Puteaux dans l'en-tête, Suresnes dans le texte, toutes deux en Île-de-France) et l'expérience aéronautique forte est demandée sans durée précise."
-  },
-  "4485868085": {
-   "status": "screened_out",
-   "title": "Remote Quantum Process Integration Engineer",
-   "company": "AVP",
-   "url": "https://www.linkedin.com/jobs/view/4485868085/",
-   "key": "remote quantum process integration engineer|avp",
-   "at": "2026-11-05T21:26:21+00:00",
-   "reason": "Poste d'intégration 3D de processeurs quantiques (airbridges, flip-chip, TSV, nanofabrication supraconductrice) sans aucun lien avec l'eau ni la chimie des eaux, malgré le titre d'ingénieur. Il demande un PhD ou Master en physique/matériaux et 3 ans ou plus d'expérience en intégration 3D, hors du profil de la candidate."
-  },
-  "4485859581": {
-   "status": "screened_out",
-   "title": "Ingénieur Moyens d'Essais - Harnais Satellites",
-   "company": "SERMA Group",
-   "url": "https://www.linkedin.com/jobs/view/4485859581/",
-   "key": "ingenieur moyens d essais harnais satellites|serma",
-   "at": "2026-11-05T21:26:21+00:00",
-   "reason": "L'offre concerne la conception et le dimensionnement de harnais électriques pour satellites, sans aucun lien avec l'eau ni la chimie des eaux, donc hors domaine. Le poste est de niveau ingénieur, mais l'expérience sur systèmes spatiaux est exigée sans durée précisée et n'a pas de rapport avec le profil."
-  },
-  "4488001767": {
-   "status": "screened_out",
-   "title": "Trainee Engineer - Rigid Riser",
-   "company": "Subsea7",
-   "url": "https://www.linkedin.com/jobs/view/4488001767/",
-   "key": "trainee engineer rigid riser|subsea7",
-   "at": "2026-11-05T21:26:21+00:00",
-   "reason": "Le poste concerne la conception et l'analyse dynamique de colonnes montantes offshore (mécanique des milieux continus, hydrodynamique numérique), sans lien avec la qualité ou le traitement de l'eau au sens de la candidate. Niveau Master 2 / ingénieur, expérience non précisée, contrat non indiqué, lieu Paris."
-  },
   "4486221094": {
    "status": "title_excluded",
    "title": "Senior Hydraulic Engineer - Water Treatment Systems",
@@ -11875,6 +11831,66 @@
    "key": "ingenieur etude de prix batiment h f|talents",
    "at": "2026-12-20T20:14:38+00:00",
    "reason": "Poste d'ingénieur étude de prix en bâtiment (chiffrage, métrés, DCE) sans aucun lien avec l'eau ni la qualité des eaux. Il demande 6 ans d'expérience minimum en chiffrage BTP, à Soisy-sous-Montmorency (Val-d'Oise, 95)."
+  },
+  "4502846159": {
+   "status": "title_excluded",
+   "title": "Stage Ingénieur Qualité Système (H/F)",
+   "company": "LISI AEROSPACE",
+   "url": "https://www.linkedin.com/jobs/view/4502846159/",
+   "key": "stage ingenieur qualite systeme h f|lisi",
+   "at": "2026-12-20T23:41:03+00:00"
+  },
+  "4502835615": {
+   "status": "title_excluded",
+   "title": "Stage Ingénieur Qualité Projets H/F",
+   "company": "LISI AEROSPACE",
+   "url": "https://www.linkedin.com/jobs/view/4502835615/",
+   "key": "stage ingenieur qualite projets h f|lisi",
+   "at": "2026-12-20T23:41:03+00:00"
+  },
+  "4504536649": {
+   "status": "title_excluded",
+   "title": "Technicien Contrôle Qualité (H/F)",
+   "company": "TerX",
+   "url": "https://www.linkedin.com/jobs/view/4504536649/",
+   "key": "technicien controle qualite h f|terx",
+   "at": "2026-12-20T23:41:03+00:00"
+  },
+  "4504536648": {
+   "status": "screened_out",
+   "title": "Ingénieur(e) essais automobile",
+   "company": "TerX",
+   "url": "https://www.linkedin.com/jobs/view/4504536648/",
+   "key": "ingenieur essais automobile|terx",
+   "at": "2026-12-20T23:41:03+00:00",
+   "reason": "Poste d'ingénieur essais automobile : planification de campagnes d'essais sur véhicules, instrumentation, traitement de données et rédaction de rapports, sans aucun lien avec l'eau. Niveau Bac+5 mais domaine hors sujet, et l'expérience demandée n'est pas chiffrée (alternance comprise)."
+  },
+  "4504531819": {
+   "status": "screened_out",
+   "title": "Ingénieur process / Réduction des rebuts",
+   "company": "TerX",
+   "url": "https://www.linkedin.com/jobs/view/4504531819/",
+   "key": "ingenieur process reduction des rebuts|terx",
+   "at": "2026-12-20T23:41:03+00:00",
+   "reason": "Le poste d'ingénieur process orienté réduction des rebuts sur tests électriques d'assemblages électroniques (brasure, soudure, composants) n'a aucun lien avec la qualité ou le traitement de l'eau. Il demande 5 ans minimum d'expérience et un profil expérimenté, ce qui ne correspond pas à une candidate junior."
+  },
+  "4504534709": {
+   "status": "screened_out",
+   "title": "Ingénieur Produit Aéronautique (H/F)",
+   "company": "TerX",
+   "url": "https://www.linkedin.com/jobs/view/4504534709/",
+   "key": "ingenieur produit aeronautique h f|terx",
+   "at": "2026-12-20T23:41:03+00:00",
+   "reason": "Poste d'ingénieur produit en aéronautique (électrovannes, équipements électrohydrauliques) : calculs hydrauliques, cahiers des charges, revues de projet et qualification en laboratoire d'essais, sans lien avec l'eau ni la qualité des eaux. Niveau Bac+5 demandant 3 ans d'expérience minimum en développement produit."
+  },
+  "4504551054": {
+   "status": "screened_out",
+   "title": "Ingénieur Mécanique/Thermique",
+   "company": "TerX",
+   "url": "https://www.linkedin.com/jobs/view/4504551054/",
+   "key": "ingenieur mecanique thermique|terx",
+   "at": "2026-12-20T23:41:03+00:00",
+   "reason": "L'offre porte sur la simulation thermique et mécanique pour des systèmes caméras spatiaux, sans lien avec l'eau ni la chimie. Le poste est de niveau Bac+5 mais demande plus de 5 ans d'expérience, à Versailles (Yvelines, hors Île-de-France visée par la règle 75/77/78/91-95 : 78 est bien en IDF, mais le poste reste hors domaine)."
   }
  }
 }
