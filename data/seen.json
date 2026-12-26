@@ -1,228 +1,5 @@
 {
  "jobs": {
-  "4489916186": {
-   "status": "title_excluded",
-   "title": "Senior Manager / Principal - Gestion de l'eau",
-   "company": "Capgemini Invent",
-   "url": "https://www.linkedin.com/jobs/view/4489916186/",
-   "key": "senior manager principal gestion de l eau|capgemini",
-   "at": "2026-11-11T06:58:41+00:00"
-  },
-  "4489920171": {
-   "status": "title_excluded",
-   "title": "Technicien de laboratoire médical H/F",
-   "company": "Alveor",
-   "url": "https://www.linkedin.com/jobs/view/4489920171/",
-   "key": "technicien de laboratoire medical h f|alveor",
-   "at": "2026-11-11T06:58:41+00:00"
-  },
-  "4489918098": {
-   "status": "title_excluded",
-   "title": "Directrice / Directeur stratégie et transformation - Waste & Water",
-   "company": "Capgemini Invent",
-   "url": "https://www.linkedin.com/jobs/view/4489918098/",
-   "key": "directrice directeur strategie et transformation waste water|capgemini",
-   "at": "2026-11-11T06:58:41+00:00"
-  },
-  "4489924057": {
-   "status": "title_excluded",
-   "title": "Consultante / Consultant en Transition Énergétique - Alternance",
-   "company": "Capgemini Engineering",
-   "url": "https://www.linkedin.com/jobs/view/4489924057/",
-   "key": "consultant consultant en transition energetique alternance|capgemini",
-   "at": "2026-11-11T06:58:41+00:00"
-  },
-  "4489920056": {
-   "status": "title_excluded",
-   "title": "Senior consultant / Manager - Construction & grands projets énergétiques",
-   "company": "Capgemini Invent",
-   "url": "https://www.linkedin.com/jobs/view/4489920056/",
-   "key": "senior consultant manager construction grands projets energetiques|capgemini",
-   "at": "2026-11-11T06:58:41+00:00"
-  },
-  "4489697990": {
-   "status": "title_excluded",
-   "title": "Consultante/Consultant Senior/Manager - Transformation Achats",
-   "company": "Capgemini Invent",
-   "url": "https://www.linkedin.com/jobs/view/4489697990/",
-   "key": "consultant consultant senior manager transformation achats|capgemini",
-   "at": "2026-11-11T06:58:41+00:00"
-  },
-  "4489921077": {
-   "status": "title_excluded",
-   "title": "Senior Manager / Principal - SAP Sustainability",
-   "company": "Capgemini Invent",
-   "url": "https://www.linkedin.com/jobs/view/4489921077/",
-   "key": "senior manager principal sap sustainability|capgemini",
-   "at": "2026-11-11T06:58:41+00:00"
-  },
-  "4489915273": {
-   "status": "title_excluded",
-   "title": "Consultante/Consultant Energy Transition & Utilities - Stage",
-   "company": "Capgemini Invent",
-   "url": "https://www.linkedin.com/jobs/view/4489915273/",
-   "key": "consultant consultant energy transition utilities stage|capgemini",
-   "at": "2026-11-11T06:58:41+00:00"
-  },
-  "4489920140": {
-   "status": "title_excluded",
-   "title": "Consultant / Senior Consultant - Energy Transition & Utilities",
-   "company": "Capgemini Invent",
-   "url": "https://www.linkedin.com/jobs/view/4489920140/",
-   "key": "consultant senior consultant energy transition utilities|capgemini",
-   "at": "2026-11-11T06:58:41+00:00"
-  },
-  "4489699981": {
-   "status": "title_excluded",
-   "title": "Director strategy & transformation - Secteur Public - PARIS",
-   "company": "Capgemini Invent",
-   "url": "https://www.linkedin.com/jobs/view/4489699981/",
-   "key": "director strategy transformation secteur public paris|capgemini",
-   "at": "2026-11-11T06:58:41+00:00"
-  },
-  "4489900982": {
-   "status": "title_excluded",
-   "title": "Senior Manager / Principal - Produits durables",
-   "company": "Capgemini Invent",
-   "url": "https://www.linkedin.com/jobs/view/4489900982/",
-   "key": "senior manager principal produits durables|capgemini",
-   "at": "2026-11-11T06:58:41+00:00"
-  },
-  "4489915196": {
-   "status": "title_excluded",
-   "title": "Technicien Qualité et Métrologie - H/F",
-   "company": "JPB SYSTEME",
-   "url": "https://www.linkedin.com/jobs/view/4489915196/",
-   "key": "technicien qualite et metrologie h f|jpb",
-   "at": "2026-11-11T06:58:41+00:00"
-  },
-  "4488606159": {
-   "status": "screened_out",
-   "title": "Quality Engineer",
-   "company": "Morgan McKinley",
-   "url": "https://www.linkedin.com/jobs/view/4488606159/",
-   "key": "quality engineer|morgan",
-   "at": "2026-11-11T09:24:51+00:00",
-   "reason": "Quality & Product Assurance Engineer dans l'électronique spatiale et défense : missions d'assurance qualité hardware, AIT, AMDEC, audits fournisseurs, sans lien avec l'eau. Poste de niveau ingénieur demandant 3-5+ ans d'expérience, en CDI à Paris, avec habilitation défense exigée."
-  },
-  "4480657739": {
-   "status": "title_excluded",
-   "title": "Stage 3 mois - Technicien Controle Qualité (h/f)",
-   "company": "BASF",
-   "url": "https://www.linkedin.com/jobs/view/4480657739/",
-   "key": "stage 3 mois technicien controle qualite h f|basf",
-   "at": "2026-11-11T10:27:24+00:00"
-  },
-  "4478929329": {
-   "status": "title_excluded",
-   "title": "Technicien(ne) de Maintenance Multitechnique – CDD",
-   "company": "Equinix",
-   "url": "https://www.linkedin.com/jobs/view/4478929329/",
-   "key": "technicien de maintenance multitechnique cdd|equinix",
-   "at": "2026-11-11T10:27:24+00:00"
-  },
-  "4471522404": {
-   "status": "title_excluded",
-   "title": "Stage - Régulations de la chaudière d'un REP – Réalisation d'un jumeau MATLAB/SIMULINK F/H",
-   "company": "Framatome",
-   "url": "https://www.linkedin.com/jobs/view/4471522404/",
-   "key": "stage regulations de la chaudiere d un rep realisation d un jumeau matlab simulink f h|framatome",
-   "at": "2026-11-11T10:27:24+00:00"
-  },
-  "4488688034": {
-   "status": "screened_out",
-   "title": "Ingénieur(e) Intégration & Validation Cryogénique",
-   "company": "Quandela",
-   "url": "https://www.linkedin.com/jobs/view/4488688034/",
-   "key": "ingenieur integration validation cryogenique|quandela",
-   "at": "2026-11-11T10:27:24+00:00",
-   "reason": "Poste d'intégration et validation d'équipements dans des cryostats pour processeurs quantiques photoniques, sans lien avec l'eau ni la qualité des eaux ; niveau ingénieur Bac+5 mais domaine hors cible. Aucune expérience chiffrée demandée, CDI non précisé, lieu Massy (Essonne, Île-de-France)."
-  },
-  "4464675775": {
-   "status": "screened_out",
-   "title": "Préventeur HSE H/F",
-   "company": "SEGULA Technologies",
-   "url": "https://www.linkedin.com/jobs/view/4464675775/",
-   "key": "preventeur hse h f|segula",
-   "at": "2026-11-11T10:27:24+00:00",
-   "reason": "Poste de préventeur HSE centré sur l'analyse des risques chimiques, le DUER, les fiches de sécurité et la réglementation sécurité/environnement (déchets, rejets d'eau, sols, frigorigènes, bruit, vibrations) ; le lien avec l'eau est marginal (rejets d'eau parmi d'autres thèmes), pas un poste de qualité ou traitement des eaux. Niveau ingénieur Bac+5 mais exige au moins 4 ans d'expérience sur poste similaire, soit au-delà de 3 ans ; localisation à Guyancourt (78) mais contrat non précisé."
-  },
-  "4481794529": {
-   "status": "title_excluded",
-   "title": "Stagiaire S&T Incubation",
-   "company": "Givaudan",
-   "url": "https://www.linkedin.com/jobs/view/4481794529/",
-   "key": "stagiaire s t incubation|givaudan",
-   "at": "2026-11-11T11:25:59+00:00"
-  },
-  "4471754761": {
-   "status": "title_excluded",
-   "title": "Stage PFE - Chargé de missions Développement durable F/H",
-   "company": "Eiffage Énergie Systèmes",
-   "url": "https://www.linkedin.com/jobs/view/4471754761/",
-   "key": "stage pfe charge de missions developpement durable f h|eiffage",
-   "at": "2026-11-11T11:25:59+00:00"
-  },
-  "4480727077": {
-   "status": "title_excluded",
-   "title": "Stage R&D ingénieur génie procédés/ énergétique H/F",
-   "company": "CEA",
-   "url": "https://www.linkedin.com/jobs/view/4480727077/",
-   "key": "stage r d ingenieur genie procedes energetique h f|cea",
-   "at": "2026-11-11T12:25:20+00:00"
-  },
-  "4481104000": {
-   "status": "title_excluded",
-   "title": "Stage Recyclage des métaux critiques : simulation et spectroscopie X pour un tri intelligent-Saclay-H/F",
-   "company": "CEA",
-   "url": "https://www.linkedin.com/jobs/view/4481104000/",
-   "key": "stage recyclage des metaux critiques simulation et spectroscopie x pour un tri intelligent saclay h f|cea",
-   "at": "2026-11-11T12:25:20+00:00"
-  },
-  "4475009332": {
-   "status": "title_excluded",
-   "title": "Technicien de maintenance HF",
-   "company": "Kanadevia Inova",
-   "url": "https://www.linkedin.com/jobs/view/4475009332/",
-   "key": "technicien de maintenance hf|kanadevia",
-   "at": "2026-11-11T12:25:20+00:00"
-  },
-  "4437197185": {
-   "status": "screened_out",
-   "title": "Chef(fe) de Projet AMO Bâtiment (F/H)",
-   "company": "setec organisation",
-   "url": "https://www.linkedin.com/jobs/view/4437197185/",
-   "key": "chef de projet amo batiment f h|setec",
-   "at": "2026-11-11T12:25:20+00:00",
-   "reason": "Poste de chef de projet en assistance à maîtrise d'ouvrage bâtiment et immobilier, sans lien avec l'eau : missions de conduite d'opération, commande publique et pilotage de projets de construction. Le poste demande 8 ans minimum d'expérience en bâtiment, incompatible avec le profil junior de la candidate."
-  },
-  "4489948233": {
-   "status": "screened_out",
-   "title": "CDD postdoctoral EcoDisco en modélisation des décisions de conservation et analyse des réseaux (H/F)",
-   "company": "Centre Lasers Intenses et Applications",
-   "url": "https://www.linkedin.com/jobs/view/4489948233/",
-   "key": "cdd postdoctoral ecodisco en modelisation des decisions de conservation et analyse des reseaux h f|centre",
-   "at": "2026-11-11T12:25:20+00:00",
-   "reason": "Post-doctorat CDD de 21 mois en modélisation de la conservation de la biodiversité et analyse de réseaux écologiques, sans lien avec la qualité ou le traitement de l'eau ; le poste exige un doctorat et deux ans d'expérience postdoctorale en décision de conservation."
-  },
-  "4473505410": {
-   "status": "screened_out",
-   "title": "Ingénieur Matériaux et Procédés H/F",
-   "company": "Expleo Group",
-   "url": "https://www.linkedin.com/jobs/view/4473505410/",
-   "key": "ingenieur materiaux et procedes h f|expleo",
-   "at": "2026-11-11T12:25:20+00:00",
-   "reason": "Poste d'ingénieur matériaux et procédés (traitements de surface, colles, peintures, REACH/RoHS) dans le secteur aéronautique/défense, sans lien avec l'eau ; le niveau ingénieur et l'expérience de 5 ans minimum ne correspondent pas au profil junior de la candidate."
-  },
-  "4480705809": {
-   "status": "screened_out",
-   "title": "Analyse de sensibilité en mécanique des fluides H/F",
-   "company": "CEA",
-   "url": "https://www.linkedin.com/jobs/view/4480705809/",
-   "key": "analyse de sensibilite en mecanique des fluides h f|cea",
-   "at": "2026-11-11T12:25:20+00:00",
-   "reason": "Stage de fin d'études en analyse de sensibilité et propagation d'incertitudes pour simulation CFD de réacteurs nucléaires, niveau Bac+5 mais sans lien avec l'eau ni la qualité des eaux. Poste de stage, donc contrat non CDI/CDD long."
-  },
   "4481769872": {
    "status": "title_excluded",
    "title": "Technicien(ne) Contrôle Physico-Chimique H/F",
@@ -6614,6 +6391,40 @@
    "key": "modeleur modeleuse bim f h|etf",
    "at": "2026-12-25T19:21:59+00:00",
    "reason": "Offre de modélisation BIM (maquettes numériques) pour un chantier ferroviaire de la ligne 15 Ouest-Sud, sans aucun lien avec l'eau ni la chimie. Le niveau est Bac+2 à Bac+5 en bâtiment/génie civil et demande une première expérience BIM, contrat CDIC, basé à Nanterre."
+  },
+  "4498528041": {
+   "status": "title_excluded",
+   "title": "Directeur / Directrice HSE Cyclife Technocentre F/H",
+   "company": "EDF",
+   "url": "https://www.linkedin.com/jobs/view/4498528041/",
+   "key": "directeur directrice hse cyclife technocentre f h|edf",
+   "at": "2026-12-26T12:35:53+00:00"
+  },
+  "4465643910": {
+   "status": "title_excluded",
+   "title": "STAGE – INGENIEUR.E AMELIORATION CONTINUE (H/F) – JANVIER 2027",
+   "company": "Guerlain",
+   "url": "https://www.linkedin.com/jobs/view/4465643910/",
+   "key": "stage ingenieur amelioration continue h f janvier 2027|guerlain",
+   "at": "2026-12-26T12:35:53+00:00"
+  },
+  "4489529269": {
+   "status": "screened_out",
+   "title": "Scientific Project Lead, Autonomous Lab",
+   "company": "Lumos",
+   "url": "https://www.linkedin.com/jobs/view/4489529269/",
+   "key": "scientific project lead autonomous lab|lumos",
+   "at": "2026-12-26T12:35:53+00:00",
+   "reason": "Poste d'expert en automatisation de laboratoire humide pour construire des tâches RL et vérificateurs de protocoles de pipetage robotisé (Hamilton, Opentrons), sans lien avec la qualité ou le traitement de l'eau : il s'agit de biologie, PCR, culture cellulaire. Niveau Bac+5 et exigence de Python, mais hors domaine eau et experience non précisée explicitement pour un profil recherchant des missions dans l'eau."
+  },
+  "4497552032": {
+   "status": "screened_out",
+   "title": "Chargé d'affaire combustible",
+   "company": "CEA",
+   "url": "https://www.linkedin.com/jobs/view/4497552032/",
+   "key": "charge d affaire combustible|cea",
+   "at": "2026-12-26T12:35:53+00:00",
+   "reason": "L'offre concerne le pilotage technique de la feuille de route combustible nucléaire (fabrication, simulation du comportement en réacteur, gestion des combustibles usés) et la documentation pour l'Autorité de Sûreté, sans lien avec l'eau. Le poste est de niveau Bac+5 cadre mais exige plus de 10 ans d'expérience dans le nucléaire."
   }
  }
 }
